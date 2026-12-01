@@ -71,7 +71,7 @@ logYellow(
 // ===== entries =====
 
 let entries = {
-  main: './src/Main.tsx',
+  main: './vendor/hubleto/assets/src/Main.tsx',
 };
 
 communityApps.map((app) => {
