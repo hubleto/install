@@ -91,6 +91,11 @@ externalApps.map((app) => {
   entries['external/' + appName] = { import: app, dependOn: 'main' };
 })
 
+customApps.map((app) => {
+  const appName = /\/(.*?)\/Loader/.exec(app)[1];
+  entries['custom/' + appName] = { import: app, dependOn: 'main' };
+})
+
 // ===== outputPath =====
 const outputPath = path.resolve(__dirname, 'public/assets/compiled/js');
 
