@@ -73,7 +73,7 @@ There are other integrations available, for example:
 
   - App can expose its settings via `Settings\Manager` service.
   - App can manage their own calendars by extending `Hubleto\App\Community\Calendar\Models\Activity` model, `Hubleto\App\Community\Calendar\Calendar` class and configuring `Calendar\Manager` service.
-  - App can integrate into workflow by using `id_workflow` and `id_workflow_step` attributes in its model, using `renderWorkflowUi` in the form React component and configuring `Workflow\Manager` service.
+  - App can integrate into workflow by using `id_workflow` and `id_workflow_step` attributes in its model, using `renderWorkflowUi` in the form React component and configuring `Workflow\Services\Manager` service.
   - App can introduce its dashboard panels by configuring `Dashboards\Manager` service.
   - App can notify user by implementing `getSidebarBadgeNumber` or `renderPriorityNotification` methods in its `Loader` class.
 
