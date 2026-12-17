@@ -1,6 +1,15 @@
-location /hubleto/ {
-  rewrite ^/hubleto/?$ /hubleto/public/index.php?$args last;
-  if (!-e $request_filename) {
-    rewrite ^/hubleto/(.*)$ /hubleto/public/index.php?route=$1&$args last;
-  }
+location = /hubleto/public/index.php {
+  include fastcgi_params;
+  fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;
+  fastcgi_pass 127.0.0.1:9100;   # your PHP-FPM / php-cgi address
+}
+
+# Assets: from disk, 404 if missing
+location ~* ^/hubleto/(.+\.(?:css|js|mjs|map|png|jpe?g|gif|svg|webp|ico|woff2?|ttf|eot|otf|pdf))$ {
+  try_files $uri /hubleto/public/$1 =404;
+}
+
+# Everything else goes to the front controller
+location ~ ^/hubleto/ {
+  rewrite ^/hubleto/(.*)$ /hubleto/public/index.php?route=$1 last;
 }

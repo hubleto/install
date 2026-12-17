@@ -106,6 +106,8 @@ const modules = [
 
 // ===== aliases =====
 const aliases = {
+  'react': path.resolve(__dirname, 'node_modules/react'),
+  'react-dom': path.resolve(__dirname, 'node_modules/react-dom'),
   '@babel/runtime': path.resolve(__dirname, 'node_modules/@babel/runtime'),
   '@hubleto/react-ui': path.resolve(__dirname, 'node_modules/@hubleto/react-ui'),
   '@hubleto/apps': path.resolve(__dirname, 'vendor/hubleto/erp/apps'),
