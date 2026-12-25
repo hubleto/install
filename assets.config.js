@@ -75,7 +75,7 @@ let entries = {
 };
 
 communityApps.map((app) => {
-  const appName = /\/(.*?)\/Loader/.exec(app)[1];
+  const appName = path.basename(path.dirname(app));
   entries['community/' + appName] = { import: app, dependOn: 'main' };
 })
 
