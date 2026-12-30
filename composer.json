@@ -20,7 +20,7 @@
         "endroid/qr-code": "^6",
         "dompdf/dompdf": "^3",
         "erusev/parsedown": "^1",
-        "phpmailer/phpmailer": "^6"
+        "phpmailer/phpmailer": "^7"
     },
     "autoload": {
         "psr-4": {
